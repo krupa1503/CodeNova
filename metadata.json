@@ -1,0 +1,6 @@
+{
+  "name": "PatiencePlay — The Most Annoying Website Ever",
+  "description": "An intentionally frustrating yet playful gaming platform by Team CodeNova (D23) featuring mischievous OTP delays, corner traps, game-swapping surprises, folding dashboards, and a 20-second cartoon logout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
